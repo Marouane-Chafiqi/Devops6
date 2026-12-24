@@ -1,7 +1,5 @@
 # Lab 6 Git : Automatisation des tests dans un pipeline CI avec GitHub Actions
 
-Dépôt : `https://github.com/lahsainiyassine/lab6-git`
-
 Calculatrice Node.js (`add`, `subtract`, `multiply`) testée via **Jest**, génération de rapport **JUnit** (`reports/junit.xml`), seuils de couverture stricts (80% minimum) et upload d'artefacts dans `.github/workflows/ci.yml`.
 
 ## Commandes principales
